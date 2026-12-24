@@ -35,8 +35,8 @@
     "demo": "npm run build && node --disable-warning=ExperimentalWarning dist/src/demo.js"
   },
   "devDependencies": {
-    "@types/node": "^24.13.6",
-    "typescript": "^7.0.2"
+    "@types/node": "^24.19.5",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.128.0"
